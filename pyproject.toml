@@ -1,0 +1,11 @@
+[project]
+name = "kitty"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Benexl", email = "benextempest@gmail.com" }]
+dependencies = []
+
+[tool.ty.environment]
+extra-paths = ["/usr/lib/kitty"]
